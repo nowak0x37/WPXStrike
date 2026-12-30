@@ -1,6 +1,7 @@
 <div align="center">
-
-# WPXStrike
+  <br>
+  <img src="https://github.com/nowak0x01/WPXStrike/assets/96009982/36f99c00-31f9-45fa-ab4d-746481a16de4" alt="WPXStrike" width="350">
+  <br>
 
 **Elevate a Cross-Site Scripting (XSS) to Remote Code Execution (RCE) or Privilege Escalation on WordPress**
 
@@ -18,6 +19,8 @@
 
 ---
 
+![3](https://github.com/nowak0x01/WPXStrike/assets/96009982/235613e8-79a7-4e66-9166-47efb5b60ceb)
+
 ## About
 
 **WPXStrike** is a single JavaScript file that turns a **Cross-Site Scripting (XSS)** vulnerability
@@ -28,6 +31,10 @@ victim's **authenticated admin session** — so every request carries the admin'
 to come from their own browser.
 
 Tested against WordPress **4.x / 5.x / 6.x / 7.x** (verified end-to-end on **WordPress 7.2**).
+<br><br>
+old video tutorial about the WPXStrike v1 (https://github.com/nowak0x01/WPXStrike)
+
+https://github.com/nowak0x01/WPXStrike/assets/96009982/08deea5f-acd2-412c-b248-28a71b0ff96d
 
 ## Files
 
